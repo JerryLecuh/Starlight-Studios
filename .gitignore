@@ -1,0 +1,10 @@
+
+# Visual Studio temporary files
+.vs/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Generated Zensical website
+site/
