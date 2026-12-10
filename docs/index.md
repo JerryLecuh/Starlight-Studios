@@ -1,5 +1,8 @@
 
 # Welcome to Starlight Studios
+<div align="center">
+  <img src="images/Stella the Cosmic Star-Cat-2.png" alt="Stella the Cosmic Star-Cat" width="300">
+</div>
 
 **Game Development Documentation**
 
@@ -8,6 +11,7 @@ Welcome to the central development hub for Starlight Studios.
 This wiki is our shared source of truth for game design, creative direction, technical development and production.
 
 ---
+
 
 ## Our Development Areas
 

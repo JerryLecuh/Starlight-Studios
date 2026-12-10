@@ -4,6 +4,7 @@ site_description = "Game Development Documentation"
 site_author = "Starlight Studios"
 site_url = "https://jerrylecuh.github.io/Starlight-Studios/"
 extra_css = ["stylesheets/extra.css"]
+logo = "images/Winking Star-Cat Mascot in Flight-1.png"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
@@ -22,7 +23,7 @@ nav = [
 [project.theme]
 # variant = "classic"
 # custom_dir = "overrides"
-# favicon = "images/favicon.png"
+favicon = "images/Stella the Cosmic Star-Cat-2.png"
 
 
 language = "en"
