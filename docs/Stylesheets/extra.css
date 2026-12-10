@@ -1,0 +1,55 @@
+
+/* =========================================
+   STARLIGHT STUDIOS - COSMIC BRAND THEME
+   ========================================= */
+
+/* Dark cosmic theme */
+[data-md-color-scheme="slate"] {
+	--md-hue: 260;
+	/* Brand colours */
+	--md-primary-fg-color: #292344;
+	--md-primary-fg-color--light: #8B7BFF;
+	--md-primary-fg-color--dark: #17152D;
+	--md-accent-fg-color: #B9A5FF;
+	--md-accent-fg-color--transparent: #B9A5FF22;
+	/* Backgrounds */
+	--md-default-bg-color: #17152D;
+	--md-default-bg-color--light: #201C38;
+	--md-default-bg-color--lighter: #292344;
+	--md-default-bg-color--lightest: #302B50;
+	/* Text */
+	--md-default-fg-color: #E8E4F5;
+	--md-default-fg-color--light: #C9C1DD;
+}
+
+/* Light cosmic theme */
+[data-md-color-scheme="default"] {
+	--md-primary-fg-color: #55458C;
+	--md-primary-fg-color--light: #8B7BFF;
+	--md-primary-fg-color--dark: #382D64;
+	--md-accent-fg-color: #7355C7;
+	--md-accent-fg-color--transparent: #7355C722;
+	--md-default-bg-color: #FAF9FF;
+	--md-default-fg-color: #292344;
+}
+
+/* Starlight Studios headings */
+.md-typeset h1,
+.md-typeset h2 {
+	font-weight: 700;
+	letter-spacing: -0.02em;
+}
+
+/* Links */
+.md-typeset a {
+	text-decoration: none;
+}
+
+	.md-typeset a:hover {
+		color: #B9A5FF;
+	}
+
+/* Rounded content elements */
+.md-button {
+	border-radius: 8px;
+}

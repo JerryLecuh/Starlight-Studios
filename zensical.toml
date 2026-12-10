@@ -3,6 +3,7 @@ site_name = "Starlight Studios"
 site_description = "Game Development Documentation"
 site_author = "Starlight Studios"
 site_url = "https://jerrylecuh.github.io/Starlight-Studios/"
+extra_css = ["stylesheets/extra.css"]
 
 # copyright = "Copyright &copy; 2026 Your name"
 
@@ -22,6 +23,8 @@ nav = [
 # variant = "classic"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
+
+
 language = "en"
 features = [
   "announce.dismiss",
