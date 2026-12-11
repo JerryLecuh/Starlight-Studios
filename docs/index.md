@@ -1,52 +1,76 @@
-
 # Welcome to Starlight Studios
+
 <div align="center">
   <img src="images/Stella the Cosmic Star-Cat-2.png" alt="Stella the Cosmic Star-Cat" width="300">
 </div>
 
-**Game Development Documentation**
+<div class="home-intro" markdown>
 
-Welcome to the central development hub for Starlight Studios.
+Welcome to **Starlight Studios** — our creative hub for game development.
 
-This wiki is our shared source of truth for game design, creative direction, technical development and production.
+This is the home of our design documentation, gameplay systems, world-building, art direction and technical development. Everything our team needs to plan, build and bring our game to life lives here.
+
+</div>
+
+<div class="home-grid">
+
+<a class="home-card" href="01-game-vision/">
+  <span class="home-card-icon">✨</span>
+  <strong>Game Vision & Direction</strong>
+  <span>Our game's vision, creative pillars, goals and scope.</span>
+</a>
+
+<a class="home-card" href="02-gameplay-systems/">
+  <span class="home-card-icon">🎮</span>
+  <strong>Gameplay & Systems</strong>
+  <span>Player movement, combat, AI, progression and gameplay mechanics.</span>
+</a>
+
+<a class="home-card" href="03-narrative-world/">
+  <span class="home-card-icon">🌌</span>
+  <strong>Narrative & World</strong>
+  <span>The story, characters, setting and world-building.</span>
+</a>
+
+<a class="home-card" href="04-art-visual-development/">
+  <span class="home-card-icon">🎨</span>
+  <strong>Art & Visual Development</strong>
+  <span>Visual direction, characters, environments, effects and UI.</span>
+</a>
+
+<a class="home-card" href="05-animation/">
+  <span class="home-card-icon">⭐</span>
+  <strong>Animation & Presentation</strong>
+  <span>Animation direction, asset breakdowns and technical specifications.</span>
+</a>
+
+<a class="home-card" href="06-audio/">
+  <span class="home-card-icon">🎵</span>
+  <strong>Audio</strong>
+  <span>Audio direction, sound effects, music and voice.</span>
+</a>
+
+<a class="home-card" href="07-technical-development/">
+  <span class="home-card-icon">⚙️</span>
+  <strong>Technical Development</strong>
+  <span>Unreal Engine, Blueprints, architecture and development standards.</span>
+</a>
+
+<a class="home-card" href="08-production-quality/">
+  <span class="home-card-icon">🚀</span>
+  <strong>Production & Quality</strong>
+  <span>Planning, team responsibilities, testing and releases.</span>
+</a>
+
+</div>
 
 ---
 
 
-## Our Development Areas
+<div align="center">
 
-### 01 – Game Vision & Direction
-Our creative vision, design pillars and project scope.
+  <p><em>Dream it. Build it. Bring it to life.</em></p>
 
-### 02 – Gameplay & Systems
-Player movement, combat, AI, progression and gameplay mechanics.
+  <p><strong>Starlight Studios</strong></p>
 
-### 03 – Narrative & World
-Story, characters, world-building and cinematics.
-
-### 04 – Art & Visual Development
-Visual direction, character art, environments, VFX and UI.
-
-### 05 – Animation & Presentation
-Animation direction, asset breakdowns and technical specifications.
-
-### 06 – Audio
-Audio direction, sound effects, music and voice.
-
-### 07 – Technical Development
-Unreal Engine architecture, Blueprints, technical standards and asset pipelines.
-
-### 08 – Production & Quality
-Roadmaps, team responsibilities, testing, risks and releases.
-
----
-
-## Technology
-
-Our current game development engine is **Unreal Engine 5.7**.
-
-Our development workflow is currently Blueprint-first.
-
----
-
-*Starlight Studios – Internal Development Documentation*
+</div>
