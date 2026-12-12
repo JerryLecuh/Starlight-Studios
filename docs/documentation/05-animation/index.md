@@ -8,10 +8,10 @@ This section documents the animation requirements and presentation of the game. 
 
 <div class="guide-grid">
 
-<a class="guide-card" href="animation-breakdown-and-asset-list.md">
+<a class="guide-card" href="animation-direction.md">
   <div class="guide-card-top">
     <span class="guide-icon">📋</span>
-    <span class="guide-status available">Available</span>
+    <span class="guide-status unavailable">Unvailable</span>
   </div>
   <strong>Animation Breakdown & Asset List</strong>
   <p>A breakdown of required player and enemy animations, organised by gameplay action and purpose.</p>
