@@ -442,3 +442,20 @@ a.guide-card:hover {
 		font-size: 0.95rem;
 	}
 }
+/* Custom Starlight Studios footer */
+.md-footer-meta {
+	display: block;
+	text-align: center;
+}
+
+.md-footer-meta__inner {
+	display: none;
+}
+
+.md-footer-meta::after {
+	content: "Copyright © 2026 Starlight Studios";
+	display: block;
+	padding: 1rem;
+	color: #b9b4d0;
+	font-size: 0.8rem;
+}	
