@@ -16,32 +16,54 @@ nav = [
   #{ "Get started" = "index.md" },
   #{ "Markdown in 5min" = "markdown.md" },
     { "Home" = "index.md" },
+
     { "Documentation" = [
         { "Game Vision & Direction" = [
-            "01-game-vision/index.md"
+            "documentation/01-game-vision/index.md"
         ]},
         { "Gameplay & Systems" = [
-            "02-gameplay-systems/index.md"
+            "documentation/02-gameplay-systems/index.md"
         ]},
         { "Narrative & World" = [
-            "03-narrative-world/index.md"
+            "documentation/03-narrative-world/index.md"
         ]},
         { "Art & Visual Development" = [
-            "04-art-visual-development/index.md"
+            "documentation/04-art-visual-development/index.md"
         ]},
         { "Animation & Presentation" = [
-            "05-animation/index.md"
+            "documentation/05-animation/index.md"
         ]},
         { "Audio" = [
-            "06-audio/index.md"
+            "documentation/06-audio/index.md"
         ]},
         { "Technical Development" = [
-            "07-technical-development/index.md"
+            "documentation/07-technical-development/index.md"
         ]},
         { "Production & Quality" = [
-            "08-production-quality/index.md"
+            "documentation/08-production-quality/index.md"
         ]}
+    ]},
+
+   
+{ "Guides" = [
+    "guides/index.md",
+
+    { "Version Control" = [
+        "guides/git-commit-guidelines.md",
+        "guides/diversion-workflow.md"
+    ]},
+
+    { "Unreal Engine" = [
+        "guides/unreal-engine-naming-conventions.md"
+    ]},
+
+    { "Project Workflow" = [
+        "guides/project-asset-organisation.md"
     ]}
+]},
+
+    { "Research" = "research/index.md" },
+    { "About" = "about/index.md" }
 ]
 
 # extra_css = ["stylesheets/extra.css"]

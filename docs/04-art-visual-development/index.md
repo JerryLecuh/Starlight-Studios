@@ -1,1 +1,0 @@
-# Art & Visual Development

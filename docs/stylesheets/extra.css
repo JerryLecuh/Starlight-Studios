@@ -177,3 +177,268 @@
     }
 }
 
+
+/* =========================================
+   STARLIGHT STUDIOS - GUIDE CARDS
+   ========================================= */
+
+.guide-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	margin: 2rem 0;
+}
+
+.guide-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	min-height: 210px;
+	padding: 1.35rem;
+	border: 1px solid #8B7BFF55;
+	border-radius: 14px;
+	background: var(--md-default-bg-color--light);
+	color: var(--md-default-fg-color) !important;
+	text-decoration: none !important;
+	transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+a.guide-card:hover {
+	transform: translateY(-4px);
+	border-color: #B9A5FF;
+	box-shadow: 0 6px 22px #8B7BFF22;
+}
+
+.guide-card-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.guide-icon {
+	font-size: 1.8rem;
+}
+
+.guide-card strong {
+	color: var(--md-accent-fg-color);
+	font-size: 1rem;
+}
+
+.guide-card p {
+	margin: 0;
+	font-size: 0.85rem;
+	line-height: 1.6;
+	opacity: 0.85;
+}
+
+.guide-category {
+	margin-top: auto;
+	font-size: 0.7rem;
+	letter-spacing: 0.08em;
+	opacity: 0.65;
+}
+
+.guide-open {
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--md-accent-fg-color);
+}
+
+.guide-status {
+	padding: 0.25rem 0.55rem;
+	border-radius: 20px;
+	font-size: 0.7rem;
+	font-weight: 600;
+}
+
+	.guide-status.available {
+		background: #8B7BFF22;
+		color: var(--md-accent-fg-color);
+	}
+
+	.guide-status.planned {
+		background: #88888818;
+		color: var(--md-default-fg-color--light);
+	}
+
+.guide-card--planned {
+	opacity: 0.75;
+}
+
+@media screen and (max-width: 600px) {
+	.guide-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* =========================================
+   STARLIGHT STUDIOS - COSMIC HANDBOOK
+   Reusable styles for all studio guides
+   ========================================= */
+
+/* Handbook hero banner */
+.handbook-hero {
+	position: relative;
+	overflow: hidden;
+	padding: 2rem;
+	margin: 1rem 0 2rem;
+	border: 1px solid #8B7BFF55;
+	border-radius: 18px;
+	background: radial-gradient(circle at 90% 10%, #8B7BFF30, transparent 35%), linear-gradient(135deg, #292344, #17152D);
+	color: #E8E4F5;
+}
+
+	.handbook-hero h1 {
+		margin-top: 0.5rem;
+		color: #FFFFFF;
+		font-weight: 800;
+	}
+
+	.handbook-hero p {
+		color: #D6C9F5;
+		margin-bottom: 0;
+	}
+
+.handbook-eyebrow {
+	color: #B9A5FF;
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.handbook-lead {
+	max-width: 800px;
+	margin: 1rem auto 2rem;
+	font-size: 1.05rem;
+	line-height: 1.8;
+}
+
+/* Section headings */
+.md-typeset .handbook-section {
+	margin-top: 2.8rem;
+	padding-bottom: 0.5rem;
+	border-bottom: 1px solid #8B7BFF44;
+}
+
+	.md-typeset .handbook-section h2 {
+		color: var(--md-accent-fg-color);
+		font-weight: 750;
+	}
+
+/* Small category labels */
+.handbook-label {
+	display: inline-block;
+	margin-bottom: 0.5rem;
+	color: var(--md-accent-fg-color);
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+/* Rule cards */
+.handbook-rule-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	margin: 1.5rem 0;
+}
+
+.handbook-rule-card {
+	padding: 1.2rem;
+	border: 1px solid #8B7BFF44;
+	border-radius: 12px;
+	background: var(--md-default-bg-color--light);
+}
+
+	.handbook-rule-card strong {
+		display: block;
+		margin-bottom: 0.4rem;
+		color: var(--md-accent-fg-color);
+	}
+
+	.handbook-rule-card p {
+		margin: 0;
+		font-size: 0.88rem;
+		line-height: 1.6;
+	}
+
+/* Code and naming examples */
+.handbook-example {
+	margin: 1.2rem 0;
+	padding: 1.2rem;
+	border: 1px solid #8B7BFF55;
+	border-radius: 12px;
+	background: var(--md-default-bg-color--light);
+}
+
+	.handbook-example code {
+		color: var(--md-accent-fg-color);
+		font-weight: 650;
+		overflow-wrap: anywhere;
+	}
+
+.handbook-example-title {
+	margin-bottom: 0.6rem;
+	color: var(--md-accent-fg-color);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+/* Important information callouts */
+.handbook-callout {
+	margin: 1.5rem 0;
+	padding: 1rem 1.2rem;
+	border-left: 4px solid #8B7BFF;
+	border-radius: 0 10px 10px 0;
+	background: #8B7BFF12;
+}
+
+	.handbook-callout strong {
+		color: var(--md-accent-fg-color);
+	}
+
+.handbook-callout--warning {
+	border-left-color: #D6A64D;
+	background: #D6A64D12;
+}
+
+.handbook-callout--success {
+	border-left-color: #65B88A;
+	background: #65B88A12;
+}
+
+/* Handbook tables */
+.md-typeset .handbook-table table {
+	width: 100%;
+	border: 1px solid #8B7BFF44;
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.md-typeset .handbook-table th {
+	background: #8B7BFF20;
+	color: var(--md-accent-fg-color);
+}
+
+.md-typeset .handbook-table tr:hover {
+	background: #8B7BFF0C;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 600px) {
+	.handbook-hero {
+		padding: 1.4rem;
+	}
+
+	.handbook-rule-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.handbook-lead {
+		font-size: 0.95rem;
+	}
+}
